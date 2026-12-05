@@ -2,7 +2,10 @@
 
 把想说的话写进纸面：选一款底色、调好字号与节奏、钤一方印章，导出 1440px 的高清图。竖排题款、朱丝栏、角标、折枝、灯笼、梅菊、残月孤雁这些中式语汇都在里面，不需要会设计也能出一张像样的笺。
 
-<img src="docs/screenshot.jpg" width="360" alt="字笺 · 编辑中的词卡与预设">
+<p align="left">
+  <img src="docs/card.png" width="300" alt="导出的卡片 · 临江仙">
+  <img src="docs/screenshot.jpg" width="300" alt="编辑界面 · 词卡与预设">
+</p>
 
 ## 功能
 
