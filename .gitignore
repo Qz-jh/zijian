@@ -1,0 +1,28 @@
+# 构建产物
+build/
+app/build/
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本地配置（含 SDK 路径，不进仓库）
+local.properties
+
+# 编辑器
+.idea/
+*.iml
+.vscode/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 设计过程稿（成品图见 docs/ 与 Releases）
+图标方案/
+排版预览/
+
+# 签名材料
+*.jks
+*.keystore
+keystore.properties
